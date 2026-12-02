@@ -162,3 +162,4 @@ This month, I finally understood how to break code into reusable functions and p
 # Month 3: geospatial Python and automation
 - Week 10: GeoPandas. Loaded, checked, joined and mapped my wards layer in code.
 - Week 11: CRS and spatial operations. Reprojected to EPSG:32631, performed spatial joins, buffers, nearest neighbor proximity queries, overlay difference coverage gaps, and clipping operations to analyze road lengths and LGA areas.
+- Week 13: Batch geospatial processing and automation. Automated batch conversion of LGA facility CSV files into reprojected GeoPackage layers (EPSG:32631) with structured file and console logging, skip-if-exists handling, error recovery, and CSV run summaries (batch_summary.csv).
